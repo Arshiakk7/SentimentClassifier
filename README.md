@@ -194,13 +194,7 @@ from sentimentclassifier import predict_sentiment, pipeline, preprocess, LABELS
 predict_sentiment("I love the design but the price is too high.")
 ```
 
----
 
-## 🏷️ Hashtags
-
-`#ai` `#artificialintelligence` `#nlp` `#machinelearning` `#python` `#progree` `#internship` `#sentimentanalysis` `#sklearn` `#textclassification`
-
----
 
 ## 👤 Author
 
